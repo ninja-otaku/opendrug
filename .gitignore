@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+*.db
+*.csv
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.aider*
